@@ -83,14 +83,14 @@ The following screenshots demonstrate practical Splunk searches and security inv
 
 | Investigation | Screenshot |
 |---|---|
-| Indexed Security Events | [View screenshot](screenshots/05-indexed-security-events.png) |
-| Failed Login Analysis | [View screenshot](screenshots/07-failed-login-analysis.png) |
-| Privileged Account Detection | [View screenshot](screenshots/14-privileged-account-detection.png) |
-| Password Spraying Investigation | [View screenshot](screenshots/17-password-spraying-investigation-results.png) |
-| Risk Scoring Analysis | [View screenshot](screenshots/22-risk-scoring-analysis.png) |
-| Risk Accumulation Analysis | [View screenshot](screenshots/23-risk-accumulation-analysis.png) |
-| Low-and-Slow Password Spraying | [View screenshot](screenshots/24-low-and-slow-password-spraying.png) |
-| Behavioral Anomaly Investigation | [View screenshot](screenshots/25-behavioral-anomaly-investigation.png) |
+| Indexed Security Events | [View screenshot](screenshots/05-indexed-security-events.PNG) |
+| Failed Login Analysis | [View screenshot](screenshots/07-failed-login-analysis.PNG) |
+| Privileged Account Detection | [View screenshot](screenshots/14-privileged-account-detection.PNG) |
+| Password Spraying Investigation | [View screenshot](screenshots/17-password-spraying-investigation-results.PNG) |
+| Risk Scoring Analysis | [View screenshot](screenshots/22-risk-scoring-analysis.PNG) |
+| Risk Accumulation Analysis | [View screenshot](screenshots/23-risk-accumulation-analysis.PNG) |
+| Low-and-Slow Password Spraying | [View screenshot](screenshots/24-low-and-slow-password-spraying.PNG) |
+| Behavioral Anomaly Investigation | [View screenshot](screenshots/25-behavioral-anomaly-investigation.PNG) |
 
 ## Important Notes
 
