@@ -1,0 +1,41 @@
+_time,host,event_type,EventCode,username,src_ip,action,dest_ip,dest_port,bytes_out,process,description,dataset_label
+2026-12-08 08:02:00,AUTH-SERVER,authentication,4624,arivera,192.168.1.40,Success,,,,,Routine daytime authentication from usual workstation,SYNTHETIC_TRAINING_DATA
+2026-12-08 08:10:00,AUTH-SERVER,authentication,4625,jsmith,192.0.2.150,Failure,,,,,Single failed authentication attempt; simulated slow password-spray activity,SYNTHETIC_TRAINING_DATA
+2026-12-08 08:30:00,AUTH-SERVER,authentication,4624,kjoseph,192.168.1.30,Success,,,,,Routine successful authentication,SYNTHETIC_TRAINING_DATA
+2026-12-08 09:05:00,WIN11-CLIENT,process,4688,arivera,192.168.1.40,ProcessStart,,,,chrome.exe,Routine browser process,SYNTHETIC_TRAINING_DATA
+2026-12-08 09:20:00,WIN11-CLIENT,network,,arivera,192.168.1.40,Connection,192.168.1.10,443,1800000,chrome.exe,Routine internal application traffic,SYNTHETIC_TRAINING_DATA
+2026-12-08 09:45:00,AUTH-SERVER,authentication,4625,kjoseph,192.0.2.150,Failure,,,,,Single failed authentication attempt; simulated slow password-spray activity,SYNTHETIC_TRAINING_DATA
+2026-12-08 10:15:00,AUTH-SERVER,authentication,4624,arivera,192.168.1.40,Success,,,,,Routine daytime authentication from usual workstation,SYNTHETIC_TRAINING_DATA
+2026-12-08 11:20:00,AUTH-SERVER,authentication,4625,mbrown,192.0.2.150,Failure,,,,,Single failed authentication attempt; simulated slow password-spray activity,SYNTHETIC_TRAINING_DATA
+2026-12-08 12:05:00,AUTH-SERVER,authentication,4624,arivera,192.168.1.40,Success,,,,,Routine daytime authentication from usual workstation,SYNTHETIC_TRAINING_DATA
+2026-12-08 13:05:00,AUTH-SERVER,authentication,4625,tthomas,192.0.2.150,Failure,,,,,Single failed authentication attempt; simulated slow password-spray activity,SYNTHETIC_TRAINING_DATA
+2026-12-08 14:30:00,AUTH-SERVER,authentication,4624,arivera,192.168.1.40,Success,,,,,Routine daytime authentication from usual workstation,SYNTHETIC_TRAINING_DATA
+2026-12-08 14:40:00,AUTH-SERVER,authentication,4625,admin,192.0.2.150,Failure,,,,,Single failed authentication attempt; simulated slow password-spray activity,SYNTHETIC_TRAINING_DATA
+2026-12-08 16:15:00,AUTH-SERVER,authentication,4625,arivera,192.0.2.150,Failure,,,,,Single failed authentication attempt; simulated slow password-spray activity,SYNTHETIC_TRAINING_DATA
+2026-12-08 18:00:00,AUTH-SERVER,authentication,4625,lchen,192.0.2.150,Failure,,,,,Single failed authentication attempt; simulated slow password-spray activity,SYNTHETIC_TRAINING_DATA
+2026-12-08 19:35:00,AUTH-SERVER,authentication,4625,dpatel,192.0.2.150,Failure,,,,,Single failed authentication attempt; simulated slow password-spray activity,SYNTHETIC_TRAINING_DATA
+2026-12-08 21:10:00,AUTH-SERVER,authentication,4625,rwilliams,192.0.2.150,Failure,,,,,Single failed authentication attempt; simulated slow password-spray activity,SYNTHETIC_TRAINING_DATA
+2026-12-08 22:45:00,AUTH-SERVER,authentication,4625,sclarke,192.0.2.150,Failure,,,,,Single failed authentication attempt; simulated slow password-spray activity,SYNTHETIC_TRAINING_DATA
+2026-12-09 00:20:00,AUTH-SERVER,authentication,4625,jmartin,192.0.2.150,Failure,,,,,Single failed authentication attempt; simulated slow password-spray activity,SYNTHETIC_TRAINING_DATA
+2026-12-09 02:00:00,AUTH-SERVER,authentication,4625,kthomas,192.0.2.150,Failure,,,,,Single failed authentication attempt; simulated slow password-spray activity,SYNTHETIC_TRAINING_DATA
+2026-12-09 03:40:00,AUTH-SERVER,authentication,4625,bjackson,192.0.2.150,Failure,,,,,Single failed authentication attempt; simulated slow password-spray activity,SYNTHETIC_TRAINING_DATA
+2026-12-09 05:20:00,AUTH-SERVER,authentication,4625,nroberts,192.0.2.150,Failure,,,,,Single failed authentication attempt; simulated slow password-spray activity,SYNTHETIC_TRAINING_DATA
+2026-12-09 07:00:00,AUTH-SERVER,authentication,4625,pwalker,192.0.2.150,Failure,,,,,Single failed authentication attempt; simulated slow password-spray activity,SYNTHETIC_TRAINING_DATA
+2026-12-09 08:04:00,AUTH-SERVER,authentication,4624,arivera,192.168.1.40,Success,,,,,Routine daytime authentication from usual workstation,SYNTHETIC_TRAINING_DATA
+2026-12-09 08:35:00,AUTH-SERVER,authentication,4624,kjoseph,192.168.1.30,Success,,,,,Routine successful authentication,SYNTHETIC_TRAINING_DATA
+2026-12-09 10:20:00,AUTH-SERVER,authentication,4624,arivera,192.168.1.40,Success,,,,,Routine daytime authentication from usual workstation,SYNTHETIC_TRAINING_DATA
+2026-12-09 11:30:00,WIN11-CLIENT,process,4688,arivera,192.168.1.40,ProcessStart,,,,outlook.exe,Routine email client process,SYNTHETIC_TRAINING_DATA
+2026-12-09 11:35:00,WIN11-CLIENT,network,,arivera,192.168.1.40,Connection,192.168.1.20,443,2400000,outlook.exe,Routine internal email traffic,SYNTHETIC_TRAINING_DATA
+2026-12-09 13:10:00,AUTH-SERVER,authentication,4624,arivera,192.168.1.40,Success,,,,,Routine daytime authentication from usual workstation,SYNTHETIC_TRAINING_DATA
+2026-12-09 15:10:00,AUTH-SERVER,authentication,4625,mbrown,192.168.1.55,Failure,,,,,Single failed authentication from usual workstation,SYNTHETIC_TRAINING_DATA
+2026-12-09 15:12:00,AUTH-SERVER,authentication,4624,mbrown,192.168.1.55,Success,,,,,Successful authentication following one failed attempt,SYNTHETIC_TRAINING_DATA
+2026-12-09 16:45:00,AUTH-SERVER,authentication,4624,arivera,192.168.1.40,Success,,,,,Routine daytime authentication from usual workstation,SYNTHETIC_TRAINING_DATA
+2026-12-10 02:11:00,AUTH-SERVER,authentication,4624,arivera,203.0.113.77,Success,,,,,Successful after-hours login from unfamiliar simulated source,SYNTHETIC_TRAINING_DATA
+2026-12-10 02:14:00,FILE-SERVER,authentication,4624,arivera,203.0.113.77,Success,,,,,Access to file server shortly after unusual login,SYNTHETIC_TRAINING_DATA
+2026-12-10 02:17:00,WIN11-CLIENT,process,4688,arivera,192.168.1.40,ProcessStart,,,,powershell.exe,PowerShell process started; simulated suspicious sequence,SYNTHETIC_TRAINING_DATA
+2026-12-10 02:19:00,WIN11-CLIENT,process,4688,arivera,192.168.1.40,ProcessStart,,,,cmd.exe,Command shell process started during unusual session,SYNTHETIC_TRAINING_DATA
+2026-12-10 02:22:00,WIN11-CLIENT,network,,arivera,192.168.1.40,Connection,198.51.100.77,443,85000000,powershell.exe,Large outbound transfer to simulated external destination,SYNTHETIC_TRAINING_DATA
+2026-12-10 02:24:00,WIN11-CLIENT,network,,arivera,192.168.1.40,Connection,198.51.100.77,443,95000000,powershell.exe,Additional outbound transfer to same simulated destination,SYNTHETIC_TRAINING_DATA
+2026-12-10 02:27:00,WIN11-CLIENT,network,,arivera,192.168.1.40,Connection,198.51.100.77,443,70000000,powershell.exe,Additional outbound transfer to same simulated destination,SYNTHETIC_TRAINING_DATA
+2026-12-10 02:31:00,WIN11-CLIENT,network,,arivera,192.168.1.40,Connection,198.51.100.77,443,60000000,powershell.exe,Additional outbound transfer to same simulated destination,SYNTHETIC_TRAINING_DATA
+2026-12-10 02:35:00,WIN11-CLIENT,network,,arivera,192.168.1.40,Connection,198.51.100.77,443,45000000,powershell.exe,Additional outbound transfer to same simulated destination,SYNTHETIC_TRAINING_DATA
